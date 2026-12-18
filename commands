@@ -1,26 +1,26 @@
 # Basic
-python hexdravik.py ____rajaaa____
+python hexdravik.py Target
 
 # Specific sites
-python hexdravik.py ____rajaaa____ --site Instagram --site Facebook --site Snapchat --site LinkedIn --site YouTube
+python hexdravik.py Target --site Instagram --site Facebook --site Snapchat --site LinkedIn --site YouTube
 
 # Print all (found + not found)
-python hexdravik.py ____rajaaa____ --print-all
+python hexdravik.py Target --print-all
 
 # Verbose (timing)
-python hexdravik.py ____rajaaa____ --verbose
+python hexdravik.py Target --verbose
 
 # CSV + TXT
-python hexdravik.py ____rajaaa____ --csv --txt
+python hexdravik.py Target --csv --txt
 
 # Multiple usernames
-python hexdravik.py "____rajaaa____{?}"
+python hexdravik.py "Target{?}"
 
 # No banner
-python hexdravik.py ____rajaaa____ --no-banner
+python hexdravik.py Target --no-banner
 
 # No color
-python hexdravik.py ____rajaaa____ --no-color
+python hexdravik.py Target --no-color
 
 # Version
 python hexdravik.py --version
