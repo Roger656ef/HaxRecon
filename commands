@@ -1,0 +1,26 @@
+# Basic
+python hexdravik.py ____rajaaa____
+
+# Specific sites
+python hexdravik.py ____rajaaa____ --site Instagram --site Facebook --site Snapchat --site LinkedIn --site YouTube
+
+# Print all (found + not found)
+python hexdravik.py ____rajaaa____ --print-all
+
+# Verbose (timing)
+python hexdravik.py ____rajaaa____ --verbose
+
+# CSV + TXT
+python hexdravik.py ____rajaaa____ --csv --txt
+
+# Multiple usernames
+python hexdravik.py "____rajaaa____{?}"
+
+# No banner
+python hexdravik.py ____rajaaa____ --no-banner
+
+# No color
+python hexdravik.py ____rajaaa____ --no-color
+
+# Version
+python hexdravik.py --version

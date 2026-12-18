@@ -1,0 +1,3703 @@
+{
+  "app": "HexDravik",
+  "version": "4.0.0",
+  "generated_at": "2026-12-17T18:37:18.272605+00:00",
+  "results": [
+    {
+      "site": "1337x",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[A-Za-z0-9]{4,12}$"
+    },
+    {
+      "site": "AllMyLinks",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-z0-9][a-z0-9-]{2,32}$"
+    },
+    {
+      "site": "Anilist",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[A-Za-z0-9]{2,20}$"
+    },
+    {
+      "site": "Airliners",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Academia.edu",
+      "url": "https://independent.academia.edu/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 3.795591500005685,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "7Cups",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Asciinema",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Atcoder",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Aparat",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Vjudge",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Arduino Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Airbit",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Archive.org",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "ArtStation",
+      "url": "https://www.artstation.com/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.6344435999926645,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "BOOTH",
+      "url": "https://____rajaaa____.booth.pm/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 0.649145800009137,
+      "context": "network error"
+    },
+    {
+      "site": "Apple Developer",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Autofrage",
+      "url": "https://www.autofrage.net/nutzer/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.999779799982207,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "About.me",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Blogger",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    {
+      "site": "AniWorld",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Bandcamp",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Avizo",
+      "url": "https://www.avizo.cz/____rajaaa____/",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.9528508000075817,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Bazar.cz",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "2Dimensions",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Behance",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Ask Fedora",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Apple Discussions",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "BiggerPockets",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "BreachSta.rs Forum",
+      "url": "https://breachsta.rs/profile/____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 0.06235810002544895,
+      "context": "network error"
+    },
+    {
+      "site": "CNET",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-z].*$"
+    },
+    {
+      "site": "BioHacking",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Audiojungle",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Bookcrossing",
+      "url": "https://www.bookcrossing.com/mybookshelf/____rajaaa____/",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.009259100013878,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "AWS Skills Profile",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Bezuzyteczna",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "BitBucket",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Archive of Our Own",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Bluesky",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Blipfoto",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Chatujme.cz",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z1-9_-]*$"
+    },
+    {
+      "site": "Cfx.re Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "9GAG",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Blitz Tactics",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Bitwarden Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "BugCrowd",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "CSSBattle",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "CTAN",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Car Talk Community",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Carbonmade",
+      "url": "https://____rajaaa____.carbonmade.com",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 1.6498603999789339,
+      "context": "network error"
+    },
+    {
+      "site": "Carrd",
+      "url": "https://____rajaaa____.carrd.co/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 1.1482117999985348,
+      "context": "network error"
+    },
+    {
+      "site": "BuzzFeed",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "CashApp",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Coders Rank",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z0-9](?:[a-zA-Z0-9]|-(?=[a-zA-Z0-9])){0,38}$"
+    },
+    {
+      "site": "BuyMeACoffee",
+      "url": "https://buymeacoff.ee/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 5.164616200025193,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "BraveCommunity",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Caddy Community",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Career.habr",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Championat",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Choice Community",
+      "url": "https://choice.community/u/____rajaaa____/summary",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.865204999980051,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Contently",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    {
+      "site": "Chess",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Clubhouse",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "CloudflareCommunity",
+      "url": "https://community.cloudflare.com/u/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.9271350000053644,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Clapper",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Code Snippet Wiki",
+      "url": "https://codesnippets.fandom.com/wiki/User:____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.68012799997814,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "ColourLovers",
+      "url": "https://www.colourlovers.com/lover/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.5724504000099842,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Codechef",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Codeberg",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Codepen",
+      "url": "https://codepen.io/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.575549899978796,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Codeforces",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Codolio",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "DEV Community",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    {
+      "site": "Cracked",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "CodeSandbox",
+      "url": "https://codesandbox.io/u/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.9606900000071619,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Coroflot",
+      "url": "https://www.coroflot.com/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.019751500018174,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "CGTrader",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "DeviantArt",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    {
+      "site": "Clozemaster",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Coinvote",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Codewars",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Crevado",
+      "url": "https://____rajaaa____.crevado.com",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 1.8396613999793772,
+      "context": "network error"
+    },
+    {
+      "site": "Cracked Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Coderwall",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Credly",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Cryptomator Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Dribbble",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    {
+      "site": "CryptoHack",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Cplusplus",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "DailyMotion",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "DigitalSpy",
+      "url": "https://forums.digitalspy.com/profile/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.562917600007495,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Exposure",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z0-9-]{1,63}$"
+    },
+    {
+      "site": "Crowdin",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Codecademy",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Cults3D",
+      "url": "https://cults3d.com/en/users/____rajaaa____/creations",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 3.153155100008007,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "DMOJ",
+      "url": "https://dmoj.ca/user/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.984137899999041,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "dcinside",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Docker Hub",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Discord.bio",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Empretienda AR",
+      "url": "https://____rajaaa____.empretienda.com.ar",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 0.30768200001330115,
+      "context": "network error"
+    },
+    {
+      "site": "Discord",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Duolingo",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Discogs",
+      "url": "https://www.discogs.com/user/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.592764300003182,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Discuss.Elastic.co",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Diskusjon.no",
+      "url": "https://www.diskusjon.no",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.9337670000095386,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Eintracht Frankfurt Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "CyberDefenders",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Dealabs",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "exophase",
+      "url": "https://www.exophase.com/user/____rajaaa____/",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 3.237324299989268,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "F3.cool",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Finanzfrage",
+      "url": "https://www.finanzfrage.net/nutzer/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.899546200002078,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "EyeEm",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Disqus",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Genius (Artists)",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z0-9]{5,50}$"
+    },
+    {
+      "site": "Genius (Users)",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z0-9]*?$"
+    },
+    {
+      "site": "Fameswap",
+      "url": "https://fameswap.com/user/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 3.201632399985101,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Fandom",
+      "url": "https://www.fandom.com/u/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.392130199994426,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Flightradar24",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "FortniteTracker",
+      "url": "https://fortnitetracker.com/profile/all/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 3.198890100000426,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Flipboard",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "GitHub",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z0-9](?:[a-zA-Z0-9]|-(?=[a-zA-Z0-9])){0,38}$"
+    },
+    {
+      "site": "Freelancer",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Fosstodon",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Envato Forum",
+      "url": "https://forums.envato.com/u/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 5.310944499971811,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Freesound",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Fanpop",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Framapiaf",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Gradle",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^(?!-)[a-zA-Z0-9-]{3,}(?<!-)$"
+    },
+    {
+      "site": "GaiaOnline",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/community/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.9039869999978691,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "GitBook",
+      "url": "https://____rajaaa____.gitbook.io/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 0.9636169000004884,
+      "context": "network error"
+    },
+    {
+      "site": "Gamespot",
+      "url": "https://www.gamespot.com/profile/____rajaaa____/",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.8084290000260808,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "GNOME VCS",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Flickr",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "GetMyUni",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Football",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Chaos",
+      "url": "https://chaos.social/@____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 21.529115899989847,
+      "context": "network error"
+    },
+    {
+      "site": "Warframe Market",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Gesundheitsfrage",
+      "url": "https://www.gesundheitsfrage.net/nutzer/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.4835428999795113,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Giant Bomb",
+      "url": "https://www.giantbomb.com/profile/____rajaaa____/",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 3.6131703999999445,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Gitea",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "GitLab",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Grailed",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Gitee",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Google Play",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Giphy",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "HackerNews",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "HackerOne",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Hackaday",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Gumroad",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "IFTTT",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[A-Za-z0-9]{3,35}$"
+    },
+    {
+      "site": "GoodReads",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "HackMD",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Harvard Scholar",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "HackerSploit",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Holopin",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Hive Blog",
+      "url": "https://hive.blog/@____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.2431252999813296,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Hugging Face",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "HackTheBox",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Hubski",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "GeeksforGeeks",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "HudsonRock",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "HackerRank",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Hashnode",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "IRC-Galleria",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Icons8 Community",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Ifunny",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "HackerEarth",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Instructables",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "ImgUp.cz",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Instagram",
+      "url": "https://instagram.com/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.3642340000078548,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Imgur",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "imood",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Intigriti",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Kongregate",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    {
+      "site": "Itch.io",
+      "url": "https://____rajaaa____.itch.io/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 0.6943447999947239,
+      "context": "network error"
+    },
+    {
+      "site": "Ionic Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Gravatar",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Jimdo",
+      "url": "https://____rajaaa____.jimdosite.com",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 1.0926037000026554,
+      "context": "network error"
+    },
+    {
+      "site": "HackenProof (Hackers)",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Instapaper",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Itemfix",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Joplin Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Kick",
+      "url": "https://kick.com/____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 0.32499579997966066,
+      "context": "network error"
+    },
+    {
+      "site": "Jellyfin Weblate",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "LinkedIn",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z0-9]{3,100}$"
+    },
+    {
+      "site": "kaskus",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Jupyter Community Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Kik",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "LiveJournal",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    {
+      "site": "Keybase",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Houzz",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Kaggle",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Kvinneguiden",
+      "url": "https://forum.kvinneguiden.no",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.0888160999747925,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "LeetCode",
+      "url": "https://leetcode.com/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.2475262000225484,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "LOR",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "LessWrong",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Launchpad",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Letterboxd",
+      "url": "https://letterboxd.com/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.314143099996727,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Issuu",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "LibraryThing",
+      "url": "https://www.librarything.com/profile/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.904776600014884,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "LemmyWorld",
+      "url": "https://lemmy.world/u/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.4352460999798495,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "LinuxFR.org",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Laracast",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Lobsters",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Medium",
+      "url": "https://medium.com/@____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 1.601003000017954,
+      "context": "network error"
+    },
+    {
+      "site": "Lichess",
+      "url": "https://lichess.org/@/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 3.1998033999989275,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Linktree",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "MMORPG Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Mamot",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Listed",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Newgrounds",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    {
+      "site": "Motorradfrage",
+      "url": "https://www.motorradfrage.net/nutzer/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.3273715999966953,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Monkeytype",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Minecraft",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "MixCloud",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Memrise",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "namuwiki",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "MyAnimeList",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Naver",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "LottieFiles",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "MyMiniFactory",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Nightbot",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Ninja Kiwi",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Needrom",
+      "url": "https://www.needrom.com/author/____rajaaa____/",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.7934480999829248,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "NintendoLife",
+      "url": "https://www.nintendolife.com/users/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 0.6626415000064299,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "NotABug.org",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Nothing Community",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Nextcloud Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "NationStates Nation",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Mydramalist",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "NitroType",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Open Collective",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "NICommunityForum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "ObservableHQ",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Odysee",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "PSNProfiles.com",
+      "url": "https://psnprofiles.com/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 0.8629553999926429,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Opensource",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "OpenGameArt",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "MuseScore",
+      "url": "https://musescore.com/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 7.8265294000157155,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "OpenStreetMap",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "NationStates Region",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Packagist",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "PentesterLab",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Pastebin",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "PCGamer",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "PepperNL",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Chollometro",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Outgress",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "HotUKdeals",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Periscope",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "OurDJTalk",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Mydealz",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Preisjaeger",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Promodescuentos",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Pinkbike",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "PlayStore",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "PepperPL",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Pepperdeals",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Playstrategy",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "pixelfed.social",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Patched",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Plurk",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Polymart",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Patreon",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "ProductHunt",
+      "url": "https://www.producthunt.com/@____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 0.8357371000165585,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Polarsteps",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Pokemon Showdown",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Pychess",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Rajce.net",
+      "url": "https://____rajaaa____.rajce.idnes.cz/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 1.1079533000010997,
+      "context": "network error"
+    },
+    {
+      "site": "programming.dev",
+      "url": "https://programming.dev/u/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.3990386000077706,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "PyPi",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Rate Your Music",
+      "url": "https://rateyourmusic.com/~____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.3261873000010382,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "PromoDJ",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Rclone Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "RubyGems",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]{1,40}"
+    },
+    {
+      "site": "Polygon",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "RuneScape",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^(?! )[\\w -]{1,12}(?<! )$"
+    },
+    {
+      "site": "PepperealsUS",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Replit.com",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Reisefrage",
+      "url": "https://www.reisefrage.net/nutzer/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.2162032000196632,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Python.org Discussions",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "ReverbNation",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Pronouns.page",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Realmeye",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.459550900006434,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Rumble",
+      "url": "https://rumble.com/user/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 0.8233967999985907,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Slack",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    {
+      "site": "Reddit",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Sbazar.cz",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "SWAPD",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "SEOForum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "SmugMug",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z]{1,35}$"
+    },
+    {
+      "site": "Scribd",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Snapchat",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-z][a-z-_.]{3,15}"
+    },
+    {
+      "site": "Rarible",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Roblox",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Shelf",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Redbubble",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Slant",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "ShitpostBot5000",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Signal",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Slides",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Ruby Forums",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Slashdot",
+      "url": "https://slashdot.org/~____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.0231513000035193,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Scratch",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Smule",
+      "url": "https://www.smule.com/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.5984590000007302,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "SoundCloud",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "RoyalCams",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Splits.io",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "SOOP",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "SpaceHey",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "SourceForge",
+      "url": "https://sourceforge.net/u/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.0478567000245675,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Spells8",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Substack",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z0-9][a-zA-Z0-9_-]{1,60}$"
+    },
+    {
+      "site": "SpeakerDeck",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Nyaa.si",
+      "url": "https://nyaa.si/user/____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 20.012732200004393,
+      "context": "network error"
+    },
+    {
+      "site": "SoylentNews",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "SportsRU",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Sportlerfrage",
+      "url": "https://www.sportlerfrage.net/nutzer/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.7600578000128735,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Speedrun.com",
+      "url": "https://speedrun.com/users/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.3535697999759577,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Sporcle",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Status Cafe",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Telegram",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z0-9_]{3,32}[^_]$"
+    },
+    {
+      "site": "SlideShare",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "SublimeForum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "TETR.IO",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "TheMovieDB",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Steam Community (User)",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Steam Community (Group)",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Topmate",
+      "url": "https://topmate.io/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.2387248000013642,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Topcoder",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Strava",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Tellonym.me",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "TryHackMe",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z0-9.]{1,16}$"
+    },
+    {
+      "site": "Tuna",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-z0-9]{4,40}$"
+    },
+    {
+      "site": "Tiendanube",
+      "url": "https://____rajaaa____.mitiendanube.com/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 0.7458650000044145,
+      "context": "network error"
+    },
+    {
+      "site": "Gutefrage",
+      "url": "https://www.gutefrage.net/nutzer/____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 42.560118900000816,
+      "context": "network error"
+    },
+    {
+      "site": "Tenor",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Splice",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Trello",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Twitter",
+      "url": "https://x.com/____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 0.11823390002246015,
+      "context": "network error"
+    },
+    {
+      "site": "tistory",
+      "url": "https://____rajaaa____.tistory.com/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 2.2250411999993958,
+      "context": "network error"
+    },
+    {
+      "site": "Terraria Forums",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "TRAKTRAIN",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Star Citizen",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Trakt",
+      "url": "https://www.trakt.tv/users/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.5366918000217993,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "TradingView",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Sketchfab",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Trawelling",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Tweakers",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "HubPages",
+      "url": "https://hubpages.com/@____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 42.41244280000683,
+      "context": "network error"
+    },
+    {
+      "site": "Typeracer",
+      "url": "https://data.typeracer.com/pit/profile?user=____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.2198742000036873,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Untappd",
+      "url": "https://untappd.com/user/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 0.7999481000006199,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "Ultimate-Guitar",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "VK",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "ThemeForest",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Valorant Forums",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "TrashboxRU",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "VSCO",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Weebly",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z0-9-]{1,63}$"
+    },
+    {
+      "site": "Velomania",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Venmo",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "VirusTotal",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Unsplash",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Velog",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "WordPress",
+      "url": "",
+      "status": "Illegal",
+      "http_status": null,
+      "query_time": null,
+      "context": "username fails regex ^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    {
+      "site": "Vero",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "VLR",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Wattpad",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Trovo",
+      "url": "https://trovo.live/s/____rajaaa____/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 6.163734200003091,
+      "context": "network error"
+    },
+    {
+      "site": "Wakatime",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "WICG Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Weblate",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Wikipedia",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "WebNode",
+      "url": "https://____rajaaa____.webnode.cz/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 2.0698580000025686,
+      "context": "network error"
+    },
+    {
+      "site": "Warrior Forum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Windy",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "WolframalphaForum",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Twitch",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Wix",
+      "url": "https://____rajaaa____.wix.com",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 2.037609400023939,
+      "context": "network error"
+    },
+    {
+      "site": "YouNow",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "babyblogRU",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Vimeo",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "authorSTREAM",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Xbox Gamertag",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Wordnik",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Wikidot",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "YouTube",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "YouPic",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "akniga",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "couchsurfing",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "dailykos",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "drive2",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Spotify",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Wykop",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "YandexMusic",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "datingRU",
+      "url": "http://dating.ru/____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 3.0100602000020444,
+      "context": "network error"
+    },
+    {
+      "site": "fixya",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "WordPressOrg",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "furaffinity",
+      "url": "https://www.furaffinity.net/user/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.222290100005921,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "eintracht",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "devRant",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "freecodecamp",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "forum_guns",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "geocaching",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "eGPU",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "irecommend",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "d3RU",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "jbzd.com.pl",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "hunting",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "interpals",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "jeuxvideo",
+      "url": "https://www.jeuxvideo.com/profil/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.3291920000046957,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "TikTok",
+      "url": "https://www.tiktok.com/@____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 21.900433400005568,
+      "context": "network error"
+    },
+    {
+      "site": "habr",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "fl",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "livelib",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "hackster",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "mastodon.cloud",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "mastodon.social",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "mstdn.social",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "leasehackr",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "minds",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "last.fm",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "kwork",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "igromania",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "mastodon.xyz",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "n8n Community",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "note",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "nnRU",
+      "url": "https://____rajaaa____.www.nn.ru/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 1.6467741999949794,
+      "context": "network error"
+    },
+    {
+      "site": "mercadolivre",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "kofi",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "nairaland.com",
+      "url": "https://www.nairaland.com/____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 2.089293800003361,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "opennet",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "moikrug",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "mstdn.io",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "npm",
+      "url": "https://www.npmjs.com/~____rajaaa____",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 1.3147081999923103,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "pikabu",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Pinterest",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "social.tchncs.de",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "pr0gramm",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "prog.hu",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "sessionize",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "omg.lol",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "tumblr",
+      "url": "https://____rajaaa____.tumblr.com/",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 0.7145288999890909,
+      "context": "network error"
+    },
+    {
+      "site": "satsisRU",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "osu!",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Wowhead",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "CurseForge",
+      "url": "https://www.curseforge.com/members/____rajaaa____/projects",
+      "status": "WAF",
+      "http_status": null,
+      "query_time": 0.05794979998609051,
+      "context": "blocked by WAF"
+    },
+    {
+      "site": "znanylekarz.pl",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "toster",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "BabyRu",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "svidbook",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "spletnik",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "Platzi",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "addons.wago.io",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "uid",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "threads",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "phpRU",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "write.as",
+      "url": "",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": null,
+      "context": "unbalanced parenthesis at position 22"
+    },
+    {
+      "site": "chaos.social",
+      "url": "https://chaos.social/@____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 21.40115680001327,
+      "context": "network error"
+    },
+    {
+      "site": "Myspace",
+      "url": "https://myspace.com/____rajaaa____",
+      "status": "Unknown",
+      "http_status": null,
+      "query_time": 61.1144551000034,
+      "context": "network error"
+    }
+  ]
+}

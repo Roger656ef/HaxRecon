@@ -1,0 +1,22 @@
+    __  __               ____                    _ __
+   / / / /__  _  ______ / __ \_________ __   __(_) |/ /
+  / /_/ / _ \| |/_/ __ `/ / / / ___/ __ `/ | / / /|  /
+ / __  /  __/>  </ /_/ / /_/ / /  / /_/ /| |/ / / /|_|
+/_/ /_/\___/_/|_|\__,_/_____/_/   \__,_/ |___/_/_/ (_)
+
+  root@hexdravik:~# HexDravik v4.2.0
+  -- username footprint checker --
+
+  [*] target: Target 
+  [*] scanning social networks...
+
+  [+] Instagram: https://www.instagram.com/Target /
+  [+] Facebook: https://www.facebook.com/Target 
+  [+] Snapchat: https://www.snapchat.com/add/Target 
+  [+] LinkedIn: https://www.linkedin.com/in/Target /
+  [+] YouTube: https://www.youtube.com/@Target 
+  [+] Reddit: https://www.reddit.com/user/Target 
+  [+] Twitch: https://www.twitch.tv/Target 
+  ...
+
+  [*] scan complete — 68 profiles found

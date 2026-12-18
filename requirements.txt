@@ -1,0 +1,3 @@
+﻿# HexDravik uses Python standard library only.
+# No external dependencies required.
+# Python 3.9+
