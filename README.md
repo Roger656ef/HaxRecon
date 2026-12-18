@@ -15,9 +15,9 @@ python hexdravik.py username
 
 ## Usage
 
-python hexdravik.py ____rajaaa____
-python hexdravik.py ____rajaaa____ --site Instagram --site Facebook
-python hexdravik.py ____rajaaa____ --print-all
+python hexdravik.py Target
+python hexdravik.py Target --site Instagram --site Facebook
+python hexdravik.py Target --print-all
 
 ## License
 
